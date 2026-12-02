@@ -38,3 +38,5 @@ Video Crom Creator tại `https://youtu.be/hXyhwFDPG5Q` bổ sung vòng giao vi�
 ## Bản sửa sau phản hồi lặp cảnh
 
 Bản 08 Demo-v3 giữ 40,2 giây, thay các select trùng trong đoạn kèn, sửa thêm các khoảng nguồn chồng ở phần mở đầu, cảnh tay và coda. Chỉ giữ hai lần dùng cảnh mắt, lần đầu đảo ngược và lần cuối chạy xuôi. So khoảng nguồn là kiểm tra kỹ thuật, vẫn cần xem chuyển động để đánh giá sự đa dạng và mạch cảm xúc. Bản này đang chờ người dùng đánh giá.
+
+Người dùng yêu cầu áp dụng cảnh nhắm mắt đầu cho cả bản 04. Bản 04 Demo-v3 đảo clip mắt đầu, giữ mắt cuối xuôi, thời lượng 30,2 giây và nhạc như bản v2. Bản 08 Demo-v3 đã qua kiểm tra giải mã, giới hạn 9 MB và tín hiệu nhạc cuối. Chuỗi ảnh đầu/giữa/cuối thể hiện mắt đầu nhắm lại và mắt cuối mở ra. Chưa coi phản hồi duyệt bản v2 là duyệt thay đổi v3.
