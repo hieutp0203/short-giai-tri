@@ -1,0 +1,4 @@
+interface:
+  display_name: "Short giải trí"
+  short_description: "Dựng short ghép nhạc TikTok và Douyin từ footage thô"
+  default_prompt: "Dùng $short-giai-tri để chọn sound từ video đang lên, dựng short giải trí và kiểm tra bản xuất trước khi gửi demo."
