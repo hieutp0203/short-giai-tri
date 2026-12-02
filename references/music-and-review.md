@@ -2,6 +2,8 @@
 
 ## Phiếu sound
 
+Áp dụng R01–R04 và R09–R10 trong [edit-rules.md](edit-rules.md). Với dự án này, khảo sát remix Việt trước khi chuyển sang bài chậm vì ý lời hợp. Giữ khả năng chọn nhạc dịu và instrumental có chủ đích; xác minh đúng đoạn có lời trước khi giới thiệu là vocal. Sau khi người dùng chọn sound/đoạn, dựng theo nó và giữ lựa chọn đó qua các sửa crop hoặc thay cảnh.
+
 Lưu một hàng cho mỗi phiên bản định dùng.
 
 | Trường | Nội dung |
@@ -36,6 +38,8 @@ Transcript hỗ trợ hiểu lời. Waveform hỗ trợ đo thời gian và mứ
 - Khi có thoại, kiểm tra cả lúc hạ nhạc và lúc hồi nhạc sau lời nói.
 
 ## Rà hình và chuyển động
+
+Áp dụng R05–R08 trong [edit-rules.md](edit-rules.md). So cả nội dung cảnh giữa các phiên bản, không chỉ khoảng nguồn trùng trong một timeline. Xem cả đường đi của máy quay; nếu nguồn lia xuống nền hoặc cắt sang tán cây thì đổi select thay vì chỉ giảm zoom.
 
 Dùng contact sheet để tìm cảnh và lỗi bố cục. Xem dày hơn ở đoạn quan trọng để kiểm tra hướng chuyển động, biên mask, độ nhòe, tốc độ chuyển và sự liên tục của hành động.
 
