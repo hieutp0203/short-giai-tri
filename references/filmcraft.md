@@ -61,3 +61,7 @@ Khi chuẩn bị audio bằng ffmpeg, dùng giá trị thời gian đầy đủ 
 Ước tính tổng bitrate theo `8 * bytes / seconds`, chừa phần cho audio và container, rồi đo dung lượng thực. Ưu tiên MP4 faststart khi công cụ hỗ trợ.
 
 Giữ project và media có thể mở lại. Khi mang sang máy khác, chuẩn bị media và kiểm tra relink. Đánh giá tương đương hiệu ứng trên bản xuất khi trao đổi project giữa công cụ.
+
+## Đảo đoạn mắt đã thử
+
+`clip.speedDuration` nhận `clips`, `speed=100`, `reverse=true`, `ripple=false`, `maintainPitch=true`, `interpolation="frameSampling"`. Đặt trên clip mắt đầu để đảo riêng khoảng nguồn đã chọn, giữ duration và các cut sau nó. CLI có thể cập nhật cả audio liên kết. Khi không muốn tiếng gốc chạy ngược, xử lý hoặc tắt riêng audio đó và giữ nhạc độc lập. Kiểm tra `reverse`, source in/out và frame đầu/giữa/cuối sau xuất.
