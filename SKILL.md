@@ -19,6 +19,8 @@ description: Dựng, sửa và đánh giá short giải trí ghép nhạc TikTok
 
 ## 1. Xem và lập danh sách select
 
+Đọc và áp dụng [references/edit-rules.md](references/edit-rules.md) trước khi chọn nhạc, lập timeline hoặc sửa bản xuất. Đối chiếu các mục ở cuối trang đó trước khi giao. Chú ý riêng cảnh lặp giữa các bản gần đây, camera đổi bố cục trong shot và sự hiện diện của vocal trong đúng đoạn trích.
+
 Kiểm tra duration, kích thước, fps và audio. Xem contact sheet để tìm cảnh, rồi xem dày hơn ở các đoạn định dùng. Ghi source in/out, chủ thể, hành động, hướng chuyển động, bố cục và vùng nguồn lỗi. Đối chiếu các khoảng nguồn đã dùng để phát hiện cả đoạn trùng vài frame. Với mỗi lần lặp có chủ đích, ghi vai trò của nó trong mạch dựng và sự thay đổi ở lần trở lại.
 
 | Tư liệu | Thông tin cần giữ để người xem hiểu |
