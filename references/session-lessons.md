@@ -1,5 +1,30 @@
 # Phiên dựng Nghịch Thủy Hàn
 
+## Phản hồi đã chốt sau các lượt sửa
+
+Người dùng phản hồi “tốt rồi” với các bản 04/08 sau sửa mắt đầu và lặp cảnh, rồi giao thử footage 21-44-51 có nam–nữ. Các ghi chú “chờ duyệt” phía trên là trạng thái lịch sử của lúc ghi.
+
+| Lỗi thực tế | Rule áp dụng |
+|---|---|
+| Dùng lại Ciray của 04 cho dự án mới quá sớm | R01–R02. Đọc footage, thử sound mới và xét lại mạch hình; bài đã duyệt không tự thành lựa chọn cho mọi dự án |
+| Bản Việt đầu của lượt thử mới bị chê; C Khiên Ti Hí DJ được chọn | Ưu tiên khảo sát remix có nhịp và diễn biến phù hợp. Không suy thành cấm nhạc Việt, luôn chọn C hoặc luôn cần nhạc giật |
+| Đoạn số 02 Sự Thật Đã Bỏ Quên được người dùng xác nhận không có lời | R03. Lỗi nằm ở đoạn được gửi; không kết luận cả bài không lời. Kết quả ASR lặp quảng cáo không được dùng để xác nhận nội dung |
+| Nhạc theo lời nhưng hình chưa theo nhịp | R04. Đánh giá câu nhạc, cụm nhấn, khoảng thở và diễn biến hành động; thay nhạc cần xét lại select và timeline |
+| Inso v1 quanh giây 03–04 cận tay, crop chặt và lia sang cây | R05. Vùng nguồn 25,3 giây có vấn đề về nội dung máy quay; giảm zoom không đủ |
+| Góc thay đầu tiên lại lia xuống nền | R05/R10. Contact sheet thưa bỏ sót diễn biến giữa shot. Bản cuối chuyển sang vùng nguồn 40 giây với bố cục rộng 64% cho riêng shot đó |
+| Cuối Inso lại dùng footage cửa/phi tiêu quen từ các bản trước | R07–R08. So lặp theo nội dung giữa các bản, không chỉ kiểm tra chồng source in/out. Thay toàn bộ phần này bằng footage tuyết 22-04-51, từ toàn cảnh sau trận đến cận biểu cảm |
+
+Người dùng đã chọn đúng trích đoạn 03 mashup Sơn Thủy Trùng Mây × Thủy Chung, cover Inso. Bản Inso v2 giữ đoạn 14,4–42,2 giây, timeline 27,8 giây; đổi sang phần Thủy Chung quanh giây 13,5. Sau sửa crop và phần kết, người dùng phản hồi “ok tốt rồi” rồi yêu cầu lưu lỗi thành rule.
+
+Bản được duyệt trong ca này
+
+```text
+E:\Youtube's Brain\outputs\short-giai-tri\Song-hanh\Inso-Remix\Song-hanh-Inso-Demo-v2.mp4
+```
+
+Demo 720 × 1280, 30 fps, 6.884.537 bytes. Giải mã, giới hạn dung lượng và tín hiệu nhạc cuối đã kiểm tra. Phản hồi người dùng là bằng chứng chấp nhận sản phẩm; không mô tả các kiểm tra kỹ thuật đó thành việc assistant đã tự nghe và xem liên tục toàn bộ bản xuất. Các mốc thời gian, mức scale và lựa chọn kết tuyết chỉ thuộc trường hợp này.
+
+
 Ngày thực hành 2026-12-02. Người dùng giao footage tại `C:\Users\Admin\Videos\Test`, yêu cầu assistant học và dựng bằng FilmCraft, rồi phản hồi qua nhiều bản xuất.
 
 Người dùng ban đầu đặt giới hạn dưới 30 giây, sau đó bỏ giới hạn để ưu tiên sản phẩm hoàn chỉnh. Hai bài giữ để phát triển là Ciray Remix và 咏春DJ. Mục tiêu chọn nhạc là xu hướng có thể kiểm chứng qua video thực tế.
@@ -30,6 +55,8 @@ Lần sửa cuối bỏ shot hồ sen ở cả hai bản. Bản 4 rút cảnh k�
 Các script lịch sử ở `.cache/` có thể mất. Khi tái sử dụng, ưu tiên project còn mở được và schema CLI hiện tại. Giữ tên nhạc, thời lượng, bitrate và nhịp cắt ở đây cùng bối cảnh của trường hợp này.
 
 ## Brain liên quan
+
+Rule rút từ các lần sửa nằm trong [edit-rules.md](edit-rules.md). Dùng rule theo điều kiện và phạm vi kiểm chứng của từng bản.
 
 Trong Youtube's Brain, tra `wiki/short-giai-tri/short-giai-tri.md` và các bài chọn nhạc, bóc tách clip, marker, keyframe, mask, J/L-cut, đối chiếu CapCut–FilmCraft. Tìm theo tên khi workspace đổi vị trí.
 
