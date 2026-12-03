@@ -17,6 +17,8 @@ description: Hỗ trợ nghiên cứu mẫu, dựng, sửa và đánh giá short
 
 Đọc [edit-rules.md](references/edit-rules.md) trước khi dựng/sửa để áp dụng các phép kiểm chống tái phạm. Đọc [session-lessons.md](references/session-lessons.md) để đối chiếu trạng thái và ca thực hành. Đọc [research-and-evidence.md](references/research-and-evidence.md) khi chọn mẫu hoặc báo cáo xu hướng/phạm vi xem. Đọc [music-and-review.md](references/music-and-review.md) khi chọn sound, đặt marker hoặc kiểm tra bản xuất. Đọc [filmcraft.md](references/filmcraft.md) khi dùng FilmCraft và xác nhận lại schema hiện tại.
 
+Đọc [dialogue-and-captions.md](references/dialogue-and-captions.md) khi dựng trích phim có thoại, phụ đề dịch hoặc nối sang montage.
+
 ## 1. Học từ thành phẩm có liên quan
 
 - Bắt đầu bằng thành phẩm của nhiều tài khoản và kiểu nội dung phù hợp yêu cầu. Tìm tutorial sau khi xác định kỹ thuật cần học; không dùng tutorial thay khảo sát thành phẩm đang lan truyền.
