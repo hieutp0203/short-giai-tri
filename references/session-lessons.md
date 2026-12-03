@@ -1,69 +1,61 @@
-# Phiên dựng Nghịch Thủy Hàn
+# Bài học thực hành và điều kiện kiểm lại
 
-## Phản hồi đã chốt sau các lượt sửa
+## Bối cảnh và trạng thái
 
-Người dùng phản hồi “tốt rồi” với các bản 04/08 sau sửa mắt đầu và lặp cảnh, rồi giao thử footage 21-44-51 có nam–nữ. Các ghi chú “chờ duyệt” phía trên là trạng thái lịch sử của lúc ghi.
+Phiên thực hành 2026-12-02–03 dùng footage Nghịch Thủy Hàn, qua nhiều vòng chọn nhạc và feedback. Giới hạn dưới 30 giây ban đầu đã được bỏ để ưu tiên sản phẩm hoàn chỉnh. Các thông số và bài nhạc dưới đây thuộc trường hợp này, không phải công thức cho mọi short.
 
-| Lỗi thực tế | Rule áp dụng |
+Trong workspace Youtube's Brain, bốn bản được giữ sau phản hồi duyệt nằm ở `short-giai-tri/exports/`:
+
+- `04-Ciray-Demo-v3.mp4`
+- `08-Vong-Xuan-DJ-Demo-v3.mp4`
+- `C-CN-Khien-Ti-Hi-DJ.mp4`
+- `Song-hanh-Inso-Demo-v2.mp4`
+
+Người dùng phản hồi tốt với 04/08 sau sửa mắt đầu và lặp cảnh rồi giao thử footage có nam–nữ. Vì vậy “v3 đang chờ duyệt” trong ghi chú cũ là trạng thái đã qua. Không chuyển lời duyệt đó sang thay đổi tiếp theo. Kiểm file thực tại trước khi gửi path/tái dùng; không phục hồi đường dẫn demo-v2 đã dọn.
+
+Kho `assets/cuts/` dùng chung có 57 select trung tính ở thời điểm tổ chức lại; tra kho trước khi cắt mới, không coi số lượng bất biến. Giữ tên nội dung, source in/out và vùng lỗi; lưu crop/effect theo project. Người dùng không cần HTML catalog. Chỉ dọn theo phạm vi cho phép và giữ nguồn gốc.
+
+## Ca Inso đã duyệt
+
+Người dùng chọn đúng trích đoạn 03 mashup Sơn Thủy Trùng Mây × Thủy Chung, cover Inso. Bản v2 dùng đoạn 14,4–42,2 giây, timeline 27,8 giây, chuyển phần Thủy Chung quanh giây 13,5. Đây là lựa chọn cụ thể, không suy mọi nhạc Việt hoặc đoạn instrumental đều không hợp.
+
+Inso v1 quanh giây 03–04 cận tay/crop chặt và lia sang cây; vùng nguồn 25,3 giây vốn có vấn đề máy quay nên giảm zoom không sửa đủ. Góc thay đầu tiên lại lia xuống nền và contact sheet thưa bỏ sót. Bản cuối chuyển sang vùng nguồn 40 giây với bố cục rộng 64% riêng shot đó.
+
+Phần kết ban đầu lại dùng footage cửa/phi tiêu quen từ các bản trước. Bản cuối thay bằng footage tuyết 22-04-51, từ toàn cảnh sau trận tới cận biểu cảm. Ca này cho thấy phải so lặp theo nội dung giữa các bản, không chỉ chồng source range trong một timeline.
+
+Sau sửa crop và kết, người dùng phản hồi “ok tốt rồi” rồi yêu cầu lưu lỗi. Demo Inso v2 là 720 × 1280, 30 fps, 6.884.537 bytes tại lần kiểm. Kiểm giải mã/dung lượng/tín hiệu cuối và lời duyệt được ghi riêng; không mô tả chúng thành assistant đã tự nghe–nhìn liên tục. Mốc, scale và kết tuyết không phải quy tắc áp cho dự án sau.
+
+## Chuyển lỗi thành phép kiểm
+
+| Feedback thực tế | Cách sửa và phép kiểm phải giữ |
 |---|---|
-| Dùng lại Ciray của 04 cho dự án mới quá sớm | R01–R02. Đọc footage, thử sound mới và xét lại mạch hình; bài đã duyệt không tự thành lựa chọn cho mọi dự án |
-| Bản Việt đầu của lượt thử mới bị chê; C Khiên Ti Hí DJ được chọn | Ưu tiên khảo sát remix có nhịp và diễn biến phù hợp. Không suy thành cấm nhạc Việt, luôn chọn C hoặc luôn cần nhạc giật |
-| Đoạn số 02 Sự Thật Đã Bỏ Quên được người dùng xác nhận không có lời | R03. Lỗi nằm ở đoạn được gửi; không kết luận cả bài không lời. Kết quả ASR lặp quảng cáo không được dùng để xác nhận nội dung |
-| Nhạc theo lời nhưng hình chưa theo nhịp | R04. Đánh giá câu nhạc, cụm nhấn, khoảng thở và diễn biến hành động; thay nhạc cần xét lại select và timeline |
-| Inso v1 quanh giây 03–04 cận tay, crop chặt và lia sang cây | R05. Vùng nguồn 25,3 giây có vấn đề về nội dung máy quay; giảm zoom không đủ |
-| Góc thay đầu tiên lại lia xuống nền | R05/R10. Contact sheet thưa bỏ sót diễn biến giữa shot. Bản cuối chuyển sang vùng nguồn 40 giây với bố cục rộng 64% cho riêng shot đó |
-| Cuối Inso lại dùng footage cửa/phi tiêu quen từ các bản trước | R07–R08. So lặp theo nội dung giữa các bản, không chỉ kiểm tra chồng source in/out. Thay toàn bộ phần này bằng footage tuyết 22-04-51, từ toàn cảnh sau trận đến cận biểu cảm |
+| Nhạc tự ghép và nhiều remix bị chê | Theo R01–R03: xác minh đúng bản/đoạn từ thành phẩm mới liên quan, thử cùng select, ghi phần đã nghe |
+| Dùng lại Ciray quá sớm cho dự án mới | Khảo sát footage/sound lại; bài được duyệt trước chỉ là ứng viên |
+| Đoạn 02 Sự Thật Đã Bỏ Quên được xác nhận không lời | Lỗi ở đoạn gửi, không kết luận cả bài không lời; không dùng ASR quảng cáo để xác nhận vocal |
+| Giây 09 rối, giây 03–04 crop chặt | R05–R06: kiểm chủ thể và động tác xuyên shot, đổi nguồn khi thiếu nội dung |
+| Giây 05 có shot hồ sen lỗi | Bỏ shot, ghi khoảng cấm trong kho và kiểm handles để không kéo lại lỗi |
+| Hình kéo sau hết nhạc | R09: rút cảnh phụ/hoàn thiện câu kết; đo stem căn cùng timeline và nghe coda nếu có khả năng |
+| Đề nghị phát triển đoạn kèn | Thử đổi mật độ theo cụm, giữ rõ hành động/kết; không khóa shot 0,6–1,2 giây thành công thức |
+| Bản 08 lặp và cuối Inso lại có phi tiêu | R07–R08: rà cả nguồn lẫn nội dung trong timeline và các bản gần đây; callback có vai trò |
+| Nhắm mắt đầu cho cả 04/08 | Đảo riêng clip mắt đầu, giữ mắt cuối xuôi; kiểm nguồn, vật lý, duration và audio liên kết |
+| Bản 19,2 giây bị chê slow vô cớ, title “Song Hành”, nhiều thao tác nhưng dở | Bỏ thao tác không có tác dụng; đối chiếu trải nghiệm mẫu và feedback, không lấy render sạch chứng minh chất lượng |
+| Cần demo Discord và path | Đo file thật, đúng bản và path tuyệt đối; không chỉ giao player người dùng không mở được |
 
-Người dùng đã chọn đúng trích đoạn 03 mashup Sơn Thủy Trùng Mây × Thủy Chung, cover Inso. Bản Inso v2 giữ đoạn 14,4–42,2 giây, timeline 27,8 giây; đổi sang phần Thủy Chung quanh giây 13,5. Sau sửa crop và phần kết, người dùng phản hồi “ok tốt rồi” rồi yêu cầu lưu lỗi thành rule.
+Ghi `lỗi/mốc/phiên bản → nguyên nhân → thay đổi → phép kiểm → kết quả`. Nếu tái phạm, tìm vì sao phép kiểm bỏ lọt rồi sửa phép kiểm; không chỉ thêm lời nhắc trùng nghĩa.
 
-Bản được duyệt trong ca này
+## Thiếu sót trong cách học
 
-```text
-E:\Youtube's Brain\outputs\short-giai-tri\Song-hanh\Inso-Remix\Song-hanh-Inso-Demo-v2.mp4
-```
+- Đã đánh giá năng lực bằng tên kỹ thuật/số mẫu thay vì sản phẩm. Chỉ gọi đã thực hành khi có bản thử được kiểm; không suy thành thạo hay editor khá.
+- Đã tìm tutorial thay thành phẩm lan truyền và có mẫu ít liên quan chỉ để đủ số. Lọc mức phù hợp trước khi tính số lượng.
+- Đã gọi xem vượt phạm vi ảnh. Lượt rà 50 clip sau đó có chuỗi ảnh phủ thời lượng, endpoint và ASR, vẫn chưa phải chuyển động liên tục kèm âm thanh đồng bộ. Không dùng nó xác nhận beat/groove/easing/ducking.
+- ASR trên nhạc có câu subscribe chung, nhãn nhạc hoặc mốc vượt file. Gắn cờ phần nghi sai, không dịch/suy nội dung từ kết quả hỏng.
+- Clip nhiều view có thể lặp cụm, là compilation, giới thiệu sản phẩm hoặc dùng VFX/broadcast nguồn. Không lấy mọi thuộc tính của clip nổi làm chuẩn hoặc quy mọi hiệu ứng cho uploader.
+- Bản thực hành 19,2 giây bị bác không phải bản duyệt và không chứng minh lên trung cấp. Bản duyệt chứng minh kết quả trong một bối cảnh, chưa chứng minh năng lực ổn định mọi thể loại.
 
-Demo 720 × 1280, 30 fps, 6.884.537 bytes. Giải mã, giới hạn dung lượng và tín hiệu nhạc cuối đã kiểm tra. Phản hồi người dùng là bằng chứng chấp nhận sản phẩm; không mô tả các kiểm tra kỹ thuật đó thành việc assistant đã tự nghe và xem liên tục toàn bộ bản xuất. Các mốc thời gian, mức scale và lựa chọn kết tuyết chỉ thuộc trường hợp này.
+## Liên hệ kiến thức
 
+Thử học khoảng giữ trước montage, chữ tương tác trước/sau nhân vật, nối dáng/vật che, motif có vai trò và biến đổi mật độ. Đây là hướng thực hành có điều kiện, không thành kỹ năng đã chứng minh chỉ nhờ quan sát.
 
-Ngày thực hành 2026-12-02. Người dùng giao footage tại `C:\Users\Admin\Videos\Test`, yêu cầu assistant học và dựng bằng FilmCraft, rồi phản hồi qua nhiều bản xuất.
+Video Crom Creator `https://youtu.be/hXyhwFDPG5Q` có ích ở vòng giao việc → kết quả → góp ý → sửa → đóng gói chỉ dẫn. Transcript/ảnh mốc không chứng minh nghe–nhìn liên tục. Tự động hóa dựng nháp không thay kiểm chất lượng.
 
-Người dùng ban đầu đặt giới hạn dưới 30 giây, sau đó bỏ giới hạn để ưu tiên sản phẩm hoàn chỉnh. Hai bài giữ để phát triển là Ciray Remix và 咏春DJ. Mục tiêu chọn nhạc là xu hướng có thể kiểm chứng qua video thực tế.
-
-| Hiện tượng | Cách sửa và bài học |
-|---|---|
-| Nhạc tự ghép bằng dây gảy/trống bị chê | Tìm bản phối và câu nhạc có bằng chứng sử dụng, thử trên hình |
-| Nhiều remix vẫn chưa đạt | Giữ đúng bản và đoạn được duyệt, đánh giá tiếp từng ứng viên theo ngữ cảnh |
-| Quanh giây 09 crop sát và đổi góc gây rối | Mở rộng hình, giữ động tác liên tục, chuyển hiệu ứng sang điểm dẫn cảnh |
-| Khoảng giây 05 có shot hồ sen lỗi | Bỏ shot, cập nhật thời lượng và ghi vùng nguồn lỗi trong select |
-| Hình kéo dài sau khi hết nhạc | So tín hiệu thật với kết hình, rút cảnh phụ, chỉnh fade và coda |
-| Người dùng đề nghị tăng nhịp ở đoạn kèn | Thử chuỗi khoảng 8 giây với shot 0,6–1,2 giây, giữ đoạn đánh chính và cảnh kết rõ |
-| Bản 08 lặp cảnh ngoài chủ đích | Audit source in/out toàn timeline, thay các khoảng dùng lại bằng select chưa dùng. Xem cả các góc gần giống dù không trùng frame. Chỉ giữ motif có lý do |
-| Đề xuất đảo mở mắt đầu thành nhắm mắt | Thử nhắm mắt để vào hồi tưởng và mở mắt cuối để trở về. Kiểm tra chuyển động đảo, không đảo cả âm thanh hay cả video. Đây là phương án đang kiểm tra, chưa được người dùng duyệt |
-| Cần test qua Discord | Xuất demo 720p, đo dung lượng và gửi path tuyệt đối |
-
-## Bản cuối để đối chiếu trên máy này
-
-```text
-E:\Youtube's Brain\outputs\short-giai-tri\Discord-demo-v2\04-Ciray-Demo-v2.mp4
-E:\Youtube's Brain\outputs\short-giai-tri\Discord-demo-v2\08-Vong-Xuan-DJ-Demo-v2.mp4
-```
-
-Bản 4 dài 30,2 giây và 7.994.921 bytes. Bản 8 dài 40,2 giây và 8.645.327 bytes. Cả hai là 720 × 1280, 30 fps, AAC stereo, MP4 faststart. Project `.fcproj` cùng tên giữ sequence 1080 × 1920. Hai demo được người dùng phản hồi “tốt” trước phần rút kinh nghiệm.
-
-Lần sửa cuối bỏ shot hồ sen ở cả hai bản. Bản 4 rút cảnh kỵ binh phụ. Bản 8 thay một phần kỵ binh bằng chuỗi theo đoạn kèn. Kết hình được căn lại với đuôi nhạc.
-
-Các script lịch sử ở `.cache/` có thể mất. Khi tái sử dụng, ưu tiên project còn mở được và schema CLI hiện tại. Giữ tên nhạc, thời lượng, bitrate và nhịp cắt ở đây cùng bối cảnh của trường hợp này.
-
-## Brain liên quan
-
-Rule rút từ các lần sửa nằm trong [edit-rules.md](edit-rules.md). Dùng rule theo điều kiện và phạm vi kiểm chứng của từng bản.
-
-Trong Youtube's Brain, tra `wiki/short-giai-tri/short-giai-tri.md` và các bài chọn nhạc, bóc tách clip, marker, keyframe, mask, J/L-cut, đối chiếu CapCut–FilmCraft. Tìm theo tên khi workspace đổi vị trí.
-
-Video Crom Creator tại `https://youtu.be/hXyhwFDPG5Q` bổ sung vòng giao việc, xem kết quả, phản hồi, sửa và đóng gói chỉ dẫn. Lần đối chiếu dùng transcript đã lưu cùng 35 khung hình chọn theo mốc. Ghi riêng phạm vi kiểm tra ảnh, lời nói và khả năng đánh giá nhạc/chuyển động.
-
-## Bản sửa sau phản hồi lặp cảnh
-
-Bản 08 Demo-v3 giữ 40,2 giây, thay các select trùng trong đoạn kèn, sửa thêm các khoảng nguồn chồng ở phần mở đầu, cảnh tay và coda. Chỉ giữ hai lần dùng cảnh mắt, lần đầu đảo ngược và lần cuối chạy xuôi. So khoảng nguồn là kiểm tra kỹ thuật, vẫn cần xem chuyển động để đánh giá sự đa dạng và mạch cảm xúc. Bản này đang chờ người dùng đánh giá.
-
-Người dùng yêu cầu áp dụng cảnh nhắm mắt đầu cho cả bản 04. Bản 04 Demo-v3 đảo clip mắt đầu, giữ mắt cuối xuôi, thời lượng 30,2 giây và nhạc như bản v2. Bản 08 Demo-v3 đã qua kiểm tra giải mã, giới hạn 9 MB và tín hiệu nhạc cuối. Chuỗi ảnh đầu/giữa/cuối thể hiện mắt đầu nhắm lại và mắt cuối mở ra. Chưa coi phản hồi duyệt bản v2 là duyệt thay đổi v3.
+Trong Youtube's Brain, tra `wiki/short-giai-tri/` về marker, keyframe, mask, J/L-cut và công cụ; tra nguồn khảo sát 50 thành phẩm để lấy nhận xét có phạm vi rõ. Giữ hồ sơ dài/dữ liệu thô trong dự án, không chép toàn bộ vào skill.

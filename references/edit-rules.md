@@ -42,6 +42,22 @@ Giữ hết câu nhạc/câu hát cần dùng và kiểm tra tín hiệu âm tha
 
 Sau sửa cuối, kiểm tra MP4 vừa render ở đúng timecode người dùng báo, vùng lân cận, chuyển cảnh và phần kết. Xem dày hơn ở shot đổi máy hoặc bố cục; một contact sheet thưa có thể bỏ qua cú lia xuống nền. Giải mã được, không chồng khoảng nguồn hay đủ RMS cuối chỉ xác nhận các thuộc tính kỹ thuật đó. Ghi riêng phần đã xem hình, nghe, xem chuyển động và phần còn chờ đánh giá. Lời duyệt chỉ áp dụng đúng phiên bản được duyệt; giữ bản cũ và giao path bản mới rõ ràng.
 
+## R11 — Không nâng phạm vi quan sát thành năng lực chưa có
+
+Ghi công cụ, đoạn và phương thức thực sự đã dùng. Chỉ gọi xem trọn khi tiếp nhận chuyển động liên tục và âm thanh đồng bộ từ đầu tới cuối; ảnh phủ thời lượng + ASR vẫn là phân tích ảnh/lời. Báo giới hạn ngay khi nó ảnh hưởng yêu cầu. Tra [research-and-evidence.md](research-and-evidence.md) để chọn cách diễn đạt đúng mức, không tăng số mẫu để che phần chưa làm.
+
+## R12 — Học từ thành phẩm phù hợp, rồi tìm hướng dẫn đúng vấn đề
+
+Chọn nhiều tài khoản/thể loại theo brief, ghi bằng chứng lan truyền và nguồn gốc. Không dùng tutorial thay thành phẩm, nhiều view thay trending đã xác minh hoặc repost TikTok thay Douyin gốc. Loại mẫu ít liên quan trước khi tính số lượng; phân biệt hiệu ứng của nguồn với phần edit thêm.
+
+## R13 — Thực hành tác dụng cụ thể thay cho checklist hiệu ứng
+
+Xác định điều người xem cần thấy/cảm nhận; có thể thuần đẹp hoặc vui. Không ép chuyện, title hay slow để đủ thời lượng. Chọn một tham chiếu → thử đoạn ngắn trong phạm vi được giao → so bản xuất → sửa → chuyển sang select khác. Đánh giá kỹ năng bằng kết quả được kiểm và tái lập, không bằng thuật ngữ hoặc số tài liệu.
+
+## R14 — Chặn tái phạm bằng phép kiểm có bằng chứng
+
+Ghi lỗi/mốc/phiên bản, nguyên nhân, thay đổi, phép kiểm trên file sau sửa và kết quả. Nếu tái phạm, sửa phép kiểm đã bỏ lọt, không chỉ thêm lời nhắc. Dùng trạng thái đã kiểm/chưa kiểm/không áp dụng, tách kỹ thuật khỏi chất lượng nghe–nhìn. Giữ phiên bản để đối chiếu khi cần; khi người dùng đã yêu cầu dọn bản cũ, giữ đúng bản duyệt trong exports và dọn trong phạm vi đó.
+
 ## Đối chiếu trước khi giao
 
 - Nhạc đúng bản/đoạn đã chọn; nhãn vocal/instrumental và bằng chứng xu hướng đúng mức xác minh.
@@ -49,3 +65,4 @@ Sau sửa cuối, kiểm tra MP4 vừa render ở đúng timecode người dùng
 - Cảnh lặp được rà cả trong timeline lẫn các bản gần đây; callback có lý do.
 - Phần kết có hình, nhạc, fade và trạng thái cảm xúc phù hợp.
 - Kiểm tra nằm trên file xuất cuối; báo cáo kỹ thuật tách khỏi đánh giá nghe–nhìn.
+

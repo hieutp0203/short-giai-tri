@@ -1,48 +1,43 @@
 # Chọn nhạc và kiểm tra nghe–nhìn
 
-## Phiếu sound
+## Phiếu sound theo phiên bản và đoạn trích
 
-Áp dụng R01–R04 và R09–R10 trong [edit-rules.md](edit-rules.md). Với dự án này, khảo sát remix Việt trước khi chuyển sang bài chậm vì ý lời hợp. Giữ khả năng chọn nhạc dịu và instrumental có chủ đích; xác minh đúng đoạn có lời trước khi giới thiệu là vocal. Sau khi người dùng chọn sound/đoạn, dựng theo nó và giữ lựa chọn đó qua các sửa crop hoặc thay cảnh.
-
-Lưu một hàng cho mỗi phiên bản định dùng.
-
-| Trường | Nội dung |
+| Trường | Nội dung xác định hoặc đánh dấu chưa biết |
 |---|---|
-| Clip | URL, tài khoản, ngày đăng, ngày kiểm tra |
-| Tín hiệu lan truyền | Số liệu đã quan sát, thời gian tăng nếu có, các clip mới dùng cùng sound |
-| Thị trường | Khu vực và kiểu nội dung đã tìm |
-| Sound | Tên bài, người phối, phiên bản, URL hoặc ID có thật |
-| Đoạn dùng | In/out trong file tham chiếu và trong bài nếu đã xác minh |
-| Cấu trúc | Câu hát, lấy đà, điểm rơi, hook nhạc cụ, cách kết |
-| Giả thuyết hình | Cảnh mở, hành động chính, phản ứng, kết |
-| Kiểm chứng | Đã xem clip nào, nghe phần nào, dữ liệu nào còn thiếu |
+| Clip dẫn tới sound | URL, uploader, ngày đăng, thời điểm kiểm tra |
+| Tín hiệu mới | View/tương tác, nguồn số liệu, tăng qua hai mốc nếu có, video mới khác dùng sound |
+| Thị trường/nguồn gốc | Nền tảng, khu vực có bằng chứng, bản gốc hay repost chưa rõ |
+| Sound chính xác | Bài, người phối, bản remix/DJ, vocal/instrumental, URL/ID thật |
+| Đoạn định dùng | File và in/out; quan hệ với đoạn trong clip tham chiếu nếu xác minh được |
+| Cấu trúc nghe được | Lấy đà, câu hát, hook, đổi sắc thái, kết; chưa nghe thì chưa xác nhận |
+| Ghép trên hình | Select đã thử, khoảnh khắc nhấn, điều cần giữ rõ, thay đổi sau thử |
+| Trạng thái | Ứng viên/thử nghiệm/người dùng chọn; phiên bản và phạm vi kiểm thực tế |
 
-Tìm video, sound và hashtag theo khu vực trong TikTok Creative Center hoặc qua giao diện và nguồn dữ liệu truy cập được. Dùng trang sound và video gần đây để hiểu cách nhạc được khai thác. Với Douyin, thử 混剪, 游戏剪辑, 古风, 卡点 cùng nhóm nội dung cụ thể, rồi truy về sound. Kiểm tra ngày và tín hiệu sử dụng mới tại lần tìm.
+Tìm qua video mới trong nhóm edit liên quan, trang sound và dữ liệu truy cập được. Dùng TikTok Creative Center/bảng nhạc làm đầu mối rồi kiểm tra video cụ thể. Với Douyin, thử 混剪, 游戏剪辑, 古风, 卡点 cùng chủ đề, rồi kiểm tra nền tảng/nguồn thực tế.
 
-Trước khi nghe, dùng tên bài cùng Remix, DJ版, Dance Remix, người phối hoặc 剪辑版 để thu hẹp ứng viên. Với đoạn đã được duyệt, tìm thêm video dùng cùng sound và các sound lân cận. Giữ độ mở khi footage, thị trường hoặc cảm xúc thay đổi.
+Dùng Remix, DJ版, Dance Remix, người phối hoặc 剪辑版 để lọc trước khi nghe. Vẫn phải so bản và đoạn: cùng tên bài có thể khác vocal, tempo, phần mở và hook. Không chọn intro nhạt chỉ vì cả bài được dùng nhiều. Giữ đúng đoạn đã duyệt khi chưa có yêu cầu thay đổi.
 
-## Câu nhạc và marker
+## Marker và câu nhạc
 
-Phân loại mốc thành bắt đầu câu, kết câu, lấy đà, nhấn, động tác, thoại và khoảng thở. Onset thể hiện biến đổi tín hiệu âm thanh. Đánh giá thêm vai trò của biến đổi đó trong câu nhạc và hành động.
+Phân loại mốc: bắt/kết câu, lấy đà, nhấn, vocal, động tác, phản ứng, thoại, khoảng thở. Thử quan hệ như động tác tới đích cùng nhấn, cắt trước nhấn để lấy đà hoặc giữ xuyên nhấn để đọc hình. Đây là phương án thử cần đánh giá, không phải công thức bảo đảm hiệu quả.
 
-Transcript hỗ trợ hiểu lời. Waveform hỗ trợ đo thời gian và mức âm thanh. Đánh giá giai điệu, groove, tính cuốn và chuyển cảnh bằng khả năng nghe–nhìn có sẵn. Ghi công cụ và phạm vi thực sự đã kiểm tra khi giới hạn cảm nhận ảnh hưởng tới kết luận.
+Waveform cho biết tín hiệu; onset cho biết biến đổi; ASR gợi ý lời. Không suy groove, đoạn hay, điểm drop hoặc hiệu quả sync từ các số đo này. Nhạc có thể dẫn bằng vocal, giai điệu, khoảng ngắt hoặc thay đổi sắc thái, không chỉ bass.
 
-Đoạn nhạc có thể hoạt động nhờ vocal, giai điệu, nhịp, khoảng ngắt, thoại, âm thanh gốc hoặc đổi sắc thái. Chọn mật độ cắt sau khi xác định điều dẫn sự chú ý.
+Đánh dấu ASR nghi sai khi có câu chung chung bị kéo cả clip, nhãn “Outro Music”, lời khác ngôn ngữ chưa giải thích hoặc timestamp vượt file. Đối chiếu caption/thời lượng khi được, nhưng chỉ chữ giống nhau chưa chứng minh mix rõ. ASR không có lời không chứng minh audio là instrumental hoặc im lặng.
 
-## Rà phần kết
+## Kiểm tra kết và thoại
 
-- So thời điểm kết hình với thời điểm nhạc thực sự dừng, kể cả fade và vùng im được pad.
-- Xác nhận chủ đích của khoảng im hoặc coda bằng brief và bản nghe–nhìn.
-- Khi bỏ cảnh, cập nhật marker, thời lượng audio, fade, nhịp chuyển và cảnh cuối.
-- Khi nối nhạc, kiểm tra câu nhạc và điểm nối. Giữ pitch/tempo theo lựa chọn dựng.
-- Khi có thoại, kiểm tra cả lúc hạ nhạc và lúc hồi nhạc sau lời nói.
+- So kết hình với phần tín hiệu nhạc thật, gồm fade; phân biệt nhạc với SFX/tiếng nguồn và vùng im được pad.
+- Khi bỏ cảnh, cập nhật marker, audio, fade và kết. Rút cảnh phụ nếu câu nhạc đã hoàn chỉnh; không giữ cảnh không cần để đủ thời lượng.
+- Khi nối, đánh giá câu nhạc, pitch/tempo và âm nối bằng nghe nếu có khả năng. Chỉ đo được tín hiệu thì ghi chưa duyệt cảm nhạc.
+- Khi ducking, kiểm lúc hạ trước lời, độ rõ từng câu và lúc hồi sau lời. Không dùng ASR có chữ làm bằng chứng nhạc đã hạ tốt.
 
-## Rà hình và chuyển động
+## Phiếu kiểm tra bản xuất
 
-Áp dụng R05–R08 trong [edit-rules.md](edit-rules.md). So cả nội dung cảnh giữa các phiên bản, không chỉ khoảng nguồn trùng trong một timeline. Xem cả đường đi của máy quay; nếu nguồn lia xuống nền hoặc cắt sang tán cây thì đổi select thay vì chỉ giảm zoom.
+Ghi file/phiên bản, công cụ/người kiểm, đoạn thực tế và kết quả. Tách kỹ thuật, hình/nguồn, chuyển động, âm thanh và hình–tiếng. Dùng trạng thái đã kiểm tra/chưa kiểm tra/không áp dụng. Tham chiếu R05–R10 trong edit-rules cho các lỗi đã tái diễn.
 
-Dùng contact sheet để tìm cảnh và lỗi bố cục. Xem dày hơn ở đoạn quan trọng để kiểm tra hướng chuyển động, biên mask, độ nhòe, tốc độ chuyển và sự liên tục của hành động.
+Giữ loa im lặng theo yêu cầu. Chỉ nhận đã nghe khi hệ thống thực sự hỗ trợ tiếp nhận âm thanh. Trích MP3, chạy ASR hoặc thấy waveform không thay việc nghe.
 
-Với nguồn ngang thành dọc, xác định vùng chủ thể cho từng shot. Chọn crop, tracking, split layout hoặc hình rộng trên nền phù hợp theo mục đích. Xử lý letterbox, phụ đề và UI theo tọa độ thật. Giữ HUD hoặc phụ đề khi cần để truyền tải nội dung.
+Kiểm crop/mask/speed qua toàn shot và vùng nối. Với giao đấu, giữ hướng, ra đòn và phản ứng; với cặp nhân vật, giữ người đang cung cấp thông tin. Ảnh đầu/giữa/cuối giúp định vị lỗi nhưng không thay chuyển động liên tục.
 
-Ghi nhận có thể đối chiếu, chẳng hạn “đã xem đoạn 08–11 giây để kiểm tra pha phản đòn” và “người dùng duyệt demo v2”. Đánh dấu mức chắc chắn của các kết luận cảm nhận.
+Lưu bằng chứng kỹ thuật, đánh giá thẩm mỹ và lời duyệt riêng. Lời duyệt chỉ áp dụng đúng phiên bản; không coi kiểm tra script là duyệt sáng tạo.
