@@ -19,6 +19,8 @@ description: Hỗ trợ nghiên cứu mẫu, dựng, sửa và đánh giá short
 
 Đọc [dialogue-and-captions.md](references/dialogue-and-captions.md) khi dựng trích phim có thoại, phụ đề dịch hoặc nối sang montage.
 
+Đọc [portrait-reveal-effects.md](references/portrait-reveal-effects.md) khi dựng màn xuất hiện nhân vật, ảnh lặp theo ô hoặc chuyển từ ảnh sang cutscene; chọn cơ chế theo tác dụng và trả hình về rõ sau nhấn.
+
 ## 1. Học từ thành phẩm có liên quan
 
 - Bắt đầu bằng thành phẩm của nhiều tài khoản và kiểu nội dung phù hợp yêu cầu. Tìm tutorial sau khi xác định kỹ thuật cần học; không dùng tutorial thay khảo sát thành phẩm đang lan truyền.

@@ -45,6 +45,10 @@ Khi được yêu cầu xem trọn, kiểm khả năng tiếp nhận liên tục
 
 Không chấm hay chỉ vì view cao/kỹ thuật nhiều; không chê cơ bản chỉ vì ít effect. Khoảng giữ có thể có vai trò. Phán đoán chất lượng phải bám trải nghiệm thực sự đã kiểm tra.
 
+## Ca chia ô rồi lộ chân dung
+
+Tra [portrait-reveal-effects.md](portrait-reveal-effects.md) để đối chiếu TikTok @ynn25_12 (7714364965091626246): giao diện máy ảnh → ảnh lặp theo dải/ô → zoom blur và viền màu → chân dung rõ. Giữ riêng báo cáo công cụ nghe nhìn với phần ảnh mẫu đã quan sát; không suy speed ramp, preset hay VFX thêm từ dấu hiệu chưa đủ. Dùng ca này để chọn tác dụng khi thực hành, không coi việc ghi nhận kỹ thuật là đã tái tạo thành công.
+
 ## Từ tham chiếu tới thực hành
 
 Chọn một tác dụng cần tái tạo → tìm hướng dẫn đúng tên khi cần → dựng thử trong phạm vi cho phép → so bản xuất bằng tiêu chí cụ thể → sửa → chuyển sang select khác. Giữ số yếu tố thay đổi đủ ít để hiểu nguyên nhân kết quả.
